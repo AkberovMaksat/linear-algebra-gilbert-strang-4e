@@ -5,7 +5,6 @@
 ![Julia](https://shields.io)
 ![License](https://shields.io)
 
-
 ## Overview
 
 Computational Linear Algebra & Spectral Theory: From-scratch implementations, numerical stability analysis, and performance benchmarks based on **Gilbert Strang's *Introduction to Linear Algebra* (4th Edition)**.
@@ -39,6 +38,28 @@ linear-algebra-gilbert-strang-4e/
 ├── .gitignore                  # Ignore rules for Python, C++, Julia, and IDEs
 ├── LICENSE                     # MIT License
 └── README.md                   # Project documentation
+```
+
+## Quick Start & Verification
+
+### Python
+```bash
+cd python
+pip install -r requirements.txt
+pytest
+```
+
+### C++20
+```bash
+cd cpp
+cmake -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+### Julia
+```bash
+julia --project=julia -e 'using Pkg; Pkg.instantiate(); Pkg.test()'
 ```
 
 ## Complete Syllabus & Progress Tracker
