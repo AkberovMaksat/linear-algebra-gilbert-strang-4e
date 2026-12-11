@@ -1,9 +1,9 @@
-# Introduction to Linear Algebra (Gilbert Strang, 4th Edition) — Computational Implementations
+﻿# Introduction to Linear Algebra (Gilbert Strang, 4th Edition) — Computational Implementations
 
-![Python](https://shields.io)
-![C++](https://shields.io)
-![Julia](https://shields.io)
-![License](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-1.10+-9558B2?style=flat&logo=julia&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 ## Overview
 
